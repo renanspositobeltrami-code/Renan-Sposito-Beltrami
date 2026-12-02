@@ -2,6 +2,14 @@
 
 Site profissional de Renan Sposito Beltrami, psicólogo em São Paulo.
 
+## Psicologia jurídica e forense
+Atuação como psicólogo perito judicial e assistente técnico, com análise de laudos, elaboração de quesitos, pareceres e acompanhamento técnico de perícias. São Paulo e demandas de outras localidades conforme viabilidade técnica. O perito atua por nomeação do juízo; o assistente técnico é indicado pela parte.
+- [Assistência técnica psicológica](https://renanspositobeltrami.netlify.app/assistencia-tecnica-psicologica.html): escopo, etapas e contato profissional.
+- [Psicólogo assistente técnico em guarda e convivência familiar](https://renanspositobeltrami.netlify.app/assistente-tecnico-psicologo-guarda.html): Assistência técnica psicológica em processos de guarda, convivência e parentalidade: quesitos, análise de laudos e pareceres.
+- [Análise de laudo psicológico judicial e parecer técnico](https://renanspositobeltrami.netlify.app/analise-laudo-psicologico-judicial.html): Análise crítica de laudos psicológicos judiciais, elaboração de parecer psicológico, quesitos complementares e esclarecimentos técnicos.
+- [Psicólogo perito judicial em São Paulo](https://renanspositobeltrami.netlify.app/psicologo-perito-judicial.html): Perícia psicológica judicial, avaliação psicológica forense e distinção entre perito nomeado pelo juízo e assistente técnico indicado pela parte.
+- [Assistência técnica psicológica em processos trabalhistas e cíveis](https://renanspositobeltrami.netlify.app/assistencia-tecnica-psicologica-trabalho.html): Análise psicológica de demandas de adoecimento relacionado ao trabalho, burnout, TEPT, dano psicológico e repercussões funcionais.
+
 ## Áreas de atuação
 - Psicoterapia na Abordagem Centrada na Pessoa (ACP): https://renanspositobeltrami.netlify.app/psicoterapia.html
 - Terapia de casal: https://renanspositobeltrami.netlify.app/terapia-de-casal.html
